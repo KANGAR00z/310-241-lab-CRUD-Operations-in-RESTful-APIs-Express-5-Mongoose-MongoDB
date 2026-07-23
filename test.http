@@ -1,0 +1,38 @@
+### 1. POST สร้างสินค้าชิ้นที่ 1
+POST http://localhost:5000/api/product
+Content-Type: application/json
+
+{
+  "name": "Mango",
+  "detail": "Nam Dok Mai",
+  "price": 45
+}
+
+### 2. POST สร้างสินค้าชิ้นที่ 2
+POST http://localhost:5000/api/product
+Content-Type: application/json
+
+{
+  "name": "Durian",
+  "detail": "Monthong",
+  "price": 120
+}
+
+### 3. GET สินค้าทั้งหมด (ต้องเห็นอย่างน้อย 2 ชิ้น)
+GET http://localhost:5000/api/product
+
+### 4. GET สินค้าด้วย ID ที่ไม่มีจริง (ทดสอบ 404)
+GET http://localhost:5000/api/product/66a1f0c2e8b4a91d3c5f7a99
+
+### 5. PUT แก้ไขราคาสินค้า (ก๊อปปี้ _id จากข้อ 1 มาใส่ท้าย URL)
+PUT http://localhost:5000/api/product/<ใส่_id_จริงตรงนี้>
+Content-Type: application/json
+
+{
+  "name": "Mango",
+  "detail": "Nam Dok Mai",
+  "price": 50
+}
+
+### 6. DELETE ลบสินค้า (ก๊อปปี้ _id จากข้อ 1 มาใส่ท้าย URL)
+DELETE http://localhost:5000/api/product/<ใส่_id_จริงตรงนี้>
